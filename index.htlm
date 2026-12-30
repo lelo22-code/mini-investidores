@@ -40,3 +40,5 @@ function zerar(){dinheiro=10;document.getElementById("msg").innerText="Começand
 </body>
 </html>
 
+
+
