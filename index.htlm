@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Investidores</title>
+<style>
+body{font-family:Arial,sans-serif;background:#fef3c7;text-align:center;padding:20px}
+h1{color:#b45309} .card{background:white;padding:20px;border-radius:15px;max-width:400px;margin:20px auto;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+button{background:#22c55e;color:white;border:none;padding:12px 20px;border-radius:10px;font-size:16px;margin:5px;cursor:pointer}
+button:hover{background:#16a34a} .cofrinho{font-size:60px}
+#msg{font-weight:bold;margin-top:15px;color:#0f766e}
+</style>
+</head>
+<body>
+<h1>💰 Mini Investidores 💰</h1>
+<p>Aprenda a guardar e fazer seu dinheiro crescer!</p>
+<div class="card">
+<div class="cofrinho">🐷</div>
+<h2>Seu Cofrinho: R$ <span id="dinheiro">10</span></h2>
+<p>Você ganhou R$ 10 de mesada!</p>
+<button onclick="guardar()">Guardar no Cofrinho (+R$ 5)</button><br>
+<button onclick="investir()">Investir (+R$ 10, mas pode perder)</button><br>
+<button onclick="gastar()">Gastar com doce (-R$ 5)</button>
+<p id="msg">Escolha o que fazer!</p>
+<button onclick="zerar()">Começar de novo</button>
+</div>
+<div class="card">
+<h3>🤔 Dica de Investidor</h3>
+<p>Quem guarda todo mês, no final tem mais! Investir é esperar o dinheiro crescer.</p>
+</div>
+<script>
+let dinheiro=10;
+function atualizar(){document.getElementById("dinheiro").innerText=dinheiro}
+function guardar(){dinheiro+=5;document.getElementById("msg").innerText="Muito bem! Você guardou! Seu dinheiro cresceu!";atualizar()}
+function investir(){if(Math.random()>0.5){dinheiro+=10;document.getElementById("msg").innerText="Uhuu! Seu investimento deu certo! +R$ 10"}else{dinheiro-=5;document.getElementById("msg").innerText="Ops! O investimento caiu um pouco. -R$ 5. Isso acontece!"}atualizar()}
+function gastar(){dinheiro-=5;document.getElementById("msg").innerText="Humm, gostoso o doce, mas seu dinheiro diminuiu!";atualizar()}
+function zerar(){dinheiro=10;document.getElementById("msg").innerText="Começando de novo!";atualizar()}
+</script>
+</body>
+</html>
