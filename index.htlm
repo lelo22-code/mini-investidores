@@ -39,3 +39,4 @@ function zerar(){dinheiro=10;document.getElementById("msg").innerText="Começand
 </script>
 </body>
 </html>
+
